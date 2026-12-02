@@ -1,10 +1,14 @@
-# Tencent Security Salon - 腾讯安全沙龙PPT
+# Tencent Security Salon（腾讯安全沙龙）- 历届会议议题PPT合集 / Tsec Salon Slides Collection
 
 ### 简介 / Repository Introduction
 
-本仓库用于整理、存放**腾讯安全沙龙**历届会议的全部议题PPT，旨在为网络安全从业者、科研人员及高校学子提供一站式的技术学习与交流资源，助力安全技术生态建设。
+本仓库用于整理、存放**腾讯安全沙龙（Tencent Security Salon）**历届会议（第1期至第9期）及 **TsecCON 2026（深圳）** 的全部议题PPT与资料，内容覆盖 **AI安全、大模型安全（LLM Security）、智能体（Agent）攻防、自动化渗透测试、红队攻防（Red Team）、云安全与云原生安全、物联网/工控安全、域安全、威胁情报、数据安全与隐私保护、开源软件供应链安全、CTF与实战攻防** 等网络安全前沿方向，旨在为网络安全从业者、科研人员及高校学子提供一站式的技术学习与交流资源，助力安全技术生态建设。
 
-###### _This repository collects and stores all the topics, presentation slides and supporting technical materials of the past sessions of **Tencent Security Salon**, aiming to provide a one-stop technical learning and communication resource for cybersecurity practitioners, researchers and college students, and boost the construction of the security technology ecosystem._
+###### _This repository collects and stores all the topics, presentation slides and supporting technical materials of **Tencent Security Salon (Tsec Salon)** Phase 1–9 and **TsecCON 2026 (Shenzhen)**, covering cutting-edge cybersecurity directions including **AI Security, LLM Security, Agent Security, Automated Penetration Testing, Red Team, Cloud & Cloud-Native Security, IoT Security, Domain Security, Threat Intelligence, Data Security & Privacy, Open-Source Supply-Chain Security, and CTF / hands-on offensive security** — a one-stop technical learning and communication resource for cybersecurity practitioners, researchers and college students._
+
+### 关键词 / Keywords
+
+> 腾讯安全 | 腾讯安全沙龙 | Tsec Salon | TsecCON | 腾讯云鼎实验室 | Tencent Cloud Ding Lab | AI安全 | 大模型安全 | LLM Security | Agent安全 | 智能体攻防 | 自动化渗透测试 | Automated Pentest | 红队 | Red Team | 攻防演练 | 云安全 | 云原生安全 | Cloud Security | 物联网安全 | IoT Security | 域安全 | 威胁情报 | Threat Intelligence | 数据安全 | 隐私保护 | 数据泄露 | 开源供应链安全 | PHP安全 | HTTP/3 | Fuzzing | CTF | 议题PPT | 演讲 slides | 网络安全学习资源
 
 
 ### 关于腾讯安全沙龙 / About Tencent Security Salon
@@ -27,12 +31,13 @@
 
 ## 历届沙龙信息汇总 / Past Salon Information Summary
 
-本仓库已收录腾讯安全沙龙第1期至第7期全部资料，覆盖国内6大核心城市及1个国际站点，各期核心信息如下：
+本仓库已收录腾讯安全沙龙第1期至第9期全部资料，以及 TsecCON 2026（深圳）全部议题，覆盖国内7大核心城市及1个国际站点，各期核心信息如下：
 
-###### _The repository has included all materials from Phase 1 to Phase 7 of Tencent Security Salon, covering 6 core domestic cities and 1 international station. The core information of each phase is as follows:_
+###### _The repository has included all materials from Phase 1 to Phase 9 of Tencent Security Salon, as well as all topics of TsecCON 2026 (Shenzhen), covering 7 core domestic cities and 1 international station. The core information of each phase is as follows:_
 
 |期数|举办时间|举办站点/城市|沙龙主题|核心技术方向|
 |---|---|---|---|---|
+|TsecCON 2026|2026.10.30|深圳|TsecCON！|AI安全、智能体（Agent）攻防、自动化渗透测试、大模型安全、开源软件供应链安全|
 |9期|2026.07.04|深圳|HackingWorld！|金融博弈、生物安全、物理安全、具身智能安全、AI安全|
 |8期|2026.04.25|北京|铸刃止戈，智御未来|类Claw安全、可信可控、智能渗透、智能代审、AI原生工具开发|
 |7期|2026.01.27|新加坡|AAAI26-可信智能体安全研讨会|可信智能体、大模型安全、RAG、联邦学习、AI对齐、分布式隐私控制|
